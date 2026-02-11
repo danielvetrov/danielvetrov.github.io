@@ -1,0 +1,297 @@
+<div class="fullscreen manifesto">
+  <div class="overlay"></div>
+  <div class="content">
+    <div class="grid">
+      <!-- Левая колонка — тишина, только фраза -->
+      <div class="left">
+        <div class="icon">⸻</div>
+        <div class="silence">
+          <span class="line"></span>
+          <span class="text">тишина до решения</span>
+        </div>
+      </div>
+
+      <!-- Правая колонка — суть -->
+      <div class="right">
+        <h1 class="title">Если картинка<br>решает всё</h1>
+        
+        <div class="manifesto-text">
+          <p class="lead">Я работаю с проектами, где визуализация — не иллюстрация, а приговор.</p>
+          <p>Где от одной картинки зависит, получит ли проект финансирование, выиграет ли тендер, поверит ли клиент.</p>
+          <p class="strong">Моя задача — сделать так, чтобы у оппонента не осталось сомнений.</p>
+          <p class="divider">⸻</p>
+          <p class="credential">20 лет практики. Архитектурное образование. Авторский метод.</p>
+        </div>
+
+        <!-- Фильтр-кнопка -->
+        <div class="cta">
+          <a href="#" class="cta-link">Если ваш проект в такой точке — обсудим</a>
+          <span class="cta-hint">→</span>
+        </div>
+
+        <!-- Минимальные контакты и цена входа -->
+        <div class="footer">
+          <div class="contacts">
+            <span>Telegram / @ваш_ник</span>
+            <span class="dot">●</span>
+            <span>daniel@3dvizual.com</span>
+          </div>
+          <div class="price">
+            Гонорар обсуждается после знакомства с задачей. Минимальная планка входа — 45 000 ₽.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  /* БАЗА: полный экран, никаких отступов, только суть */
+  .fullscreen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: #000;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #fff;
+    letter-spacing: -0.01em;
+    line-height: 1.4;
+  }
+
+  /* Фоновое изображение — твоя сильнейшая работа, сейчас заглушка */
+  .fullscreen {
+    background-image: url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=80');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  /* Тёмная вуаль — для читаемости текста, убирает «дешёвый глянец» */
+  .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(2px);
+    z-index: 1;
+  }
+
+  /* Контент — выше вуали, сетка для двух колонок */
+  .content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 5%;
+    box-sizing: border-box;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 4rem;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+
+  /* ЛЕВАЯ КОЛОНКА — тишина, пустота, намёк */
+  .left {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    height: 80vh;
+    opacity: 0.7;
+  }
+
+  .icon {
+    font-size: 2rem;
+    line-height: 1;
+    color: #aaa;
+  }
+
+  .silence {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .line {
+    display: block;
+    width: 60px;
+    height: 1px;
+    background: rgba(255,255,255,0.3);
+  }
+
+  .silence .text {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: rgba(255,255,255,0.5);
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    margin-left: 20px;
+  }
+
+  /* ПРАВАЯ КОЛОНКА — удар, суть, аргумент */
+  .right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 80vh;
+  }
+
+  .title {
+    font-size: clamp(2.8rem, 6vw, 5rem);
+    font-weight: 600;
+    line-height: 1.1;
+    margin: 0 0 2rem 0;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+    color: #fff;
+  }
+
+  .manifesto-text {
+    max-width: 550px;
+  }
+
+  .lead {
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: rgba(255,255,255,0.95);
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+  }
+
+  .manifesto-text p {
+    font-size: 1rem;
+    color: rgba(255,255,255,0.75);
+    margin-bottom: 1rem;
+    line-height: 1.6;
+  }
+
+  .strong {
+    font-weight: 600;
+    color: rgba(255,255,255,0.95);
+    font-size: 1.1rem;
+  }
+
+  .divider {
+    margin: 1.5rem 0;
+    color: rgba(255,255,255,0.3);
+    font-size: 1.2rem;
+  }
+
+  .credential {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: rgba(255,255,255,0.6);
+    margin-bottom: 2rem;
+  }
+
+  /* КНОПКА-ФИЛЬТР — никаких «заказать», только приглашение равных */
+  .cta {
+    margin: 1.5rem 0 2.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .cta-link {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #fff;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    padding-bottom: 0.3rem;
+    transition: all 0.2s;
+  }
+
+  .cta-link:hover {
+    border-bottom-color: #fff;
+    color: #fff;
+  }
+
+  .cta-hint {
+    color: rgba(255,255,255,0.5);
+    font-size: 1.4rem;
+    transition: transform 0.2s;
+  }
+
+  .cta:hover .cta-hint {
+    transform: translateX(5px);
+    color: #fff;
+  }
+
+  /* ПОДВАЛ — контакты и цена входа. Без заискивания, сухо, ясно */
+  .footer {
+    margin-top: auto;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding-top: 1.5rem;
+  }
+
+  .contacts {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: rgba(255,255,255,0.55);
+    margin-bottom: 0.75rem;
+  }
+
+  .dot {
+    color: rgba(255,255,255,0.25);
+  }
+
+  .price {
+    font-size: 0.75rem;
+    color: rgba(255,255,255,0.4);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  /* МОБИЛЬНАЯ АДАПТАЦИЯ — только читаемость, функционал не нужен */
+  @media screen and (max-width: 900px) {
+    .grid {
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+    
+    .left {
+      display: none;
+    }
+    
+    .right {
+      height: auto;
+      padding: 2rem 0;
+    }
+    
+    .title {
+      font-size: 2.5rem;
+    }
+    
+    .fullscreen {
+      position: relative;
+      min-height: 100vh;
+      height: auto;
+    }
+    
+    .content {
+      align-items: flex-start;
+      padding: 2rem 1.5rem;
+    }
+  }
+
+  /* Шрифт Inter — загружаем, если нет */
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+</style>
